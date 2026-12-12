@@ -1,8 +1,22 @@
 {
  "version": 1,
  "model": "mobilenet_v3_small_224_imagenet_l2",
- "generatedAt": "2026-12-12T09:24:05Z",
+ "generatedAt": "2026-12-12T10:08:10Z",
  "files": [
+  {
+   "set": "30th",
+   "file": "embeddings/embeddings-30th.json",
+   "cards": 158,
+   "bytes": 123200,
+   "sha256": "d863cabe0f09ba7dbc6846b2ca55b634f835b9d55a7a31a9d9f9d7a8241e9690"
+  },
+  {
+   "set": "me01",
+   "file": "embeddings/embeddings-me01.json",
+   "cards": 188,
+   "bytes": 146570,
+   "sha256": "94c7a121da490f1b22e01b00801c09eab8065e9c94154de633d2f0ac20533379"
+  },
   {
    "set": "me02.5",
    "file": "embeddings/embeddings-me02.5.json",
@@ -32,6 +46,13 @@
    "sha256": "ef692d30c3dca8887783a0bfdcd0d24cd3af704c8094692099fa1f9628762c9d"
   },
   {
+   "set": "me05",
+   "file": "embeddings/embeddings-me05.json",
+   "cards": 120,
+   "bytes": 93598,
+   "sha256": "8481897e2899f6ddc727ad92db347ff2fd00750cf345e9745ab23f437383b382"
+  },
+  {
    "set": "me06",
    "file": "embeddings/embeddings-me06.json",
    "cards": 141,
@@ -51,6 +72,13 @@
    "cards": 180,
    "bytes": 140700,
    "sha256": "d42ba5dd7f251185b2c2367ad14c86c493cc4a376e36864e40cdef9b8e5548ec"
+  },
+  {
+   "set": "sv09",
+   "file": "embeddings/embeddings-sv09.json",
+   "cards": 190,
+   "bytes": 148128,
+   "sha256": "78d68f3cd06848697423f35044ce7f4ea37f574cfbb7577f1b049b18eeeed9de"
   },
   {
    "set": "sv10.5b",
