@@ -1,0 +1,77 @@
+{
+ "version": 1,
+ "model": "mobilenet_v3_small_224_imagenet_l2",
+ "generatedAt": "2026-12-12T09:24:05Z",
+ "files": [
+  {
+   "set": "me02.5",
+   "file": "embeddings/embeddings-me02.5.json",
+   "cards": 295,
+   "bytes": 230515,
+   "sha256": "57a193205377ce82f28321113ec3c65d3c1f930dbbe85f3507abc9873631f92b"
+  },
+  {
+   "set": "me02",
+   "file": "embeddings/embeddings-me02.json",
+   "cards": 130,
+   "bytes": 101388,
+   "sha256": "2ecdbfea0916f0c87fd75af42e23843f8ca9184c5f4095e9680ba65763c73fd7"
+  },
+  {
+   "set": "me03",
+   "file": "embeddings/embeddings-me03.json",
+   "cards": 124,
+   "bytes": 96714,
+   "sha256": "bb3ce3eb8879e89b8ea143dd97e49337aef73fd0ae4875235175c8aee6948d82"
+  },
+  {
+   "set": "me04",
+   "file": "embeddings/embeddings-me04.json",
+   "cards": 122,
+   "bytes": 95156,
+   "sha256": "ef692d30c3dca8887783a0bfdcd0d24cd3af704c8094692099fa1f9628762c9d"
+  },
+  {
+   "set": "me06",
+   "file": "embeddings/embeddings-me06.json",
+   "cards": 141,
+   "bytes": 109957,
+   "sha256": "120f31765b6448fd6db3451fd43fa55397e131b4ada93c9c2094f42238ce3f34"
+  },
+  {
+   "set": "sv03.5",
+   "file": "embeddings/embeddings-sv03.5.json",
+   "cards": 207,
+   "bytes": 161787,
+   "sha256": "4fc59ae9182c88f99b9a7692771732fdc2dbe9559d696e5fe3bdebf35363fba0"
+  },
+  {
+   "set": "sv08.5",
+   "file": "embeddings/embeddings-sv08.5.json",
+   "cards": 180,
+   "bytes": 140700,
+   "sha256": "d42ba5dd7f251185b2c2367ad14c86c493cc4a376e36864e40cdef9b8e5548ec"
+  },
+  {
+   "set": "sv10.5b",
+   "file": "embeddings/embeddings-sv10.5b.json",
+   "cards": 172,
+   "bytes": 134625,
+   "sha256": "d9e71125444d90262fef87b6b6d883bbf0ee3ec5397268231dbce99d3c11e728"
+  },
+  {
+   "set": "sv10.5w",
+   "file": "embeddings/embeddings-sv10.5w.json",
+   "cards": 173,
+   "bytes": 135407,
+   "sha256": "b8274cf078248d4f3b20d2e9eaf574f7d26f62b5a53ab5ac3d4715f0c8c01af2"
+  },
+  {
+   "set": "sv10",
+   "file": "embeddings/embeddings-sv10.json",
+   "cards": 244,
+   "bytes": 190194,
+   "sha256": "7c97a7dc1d4e2fbe85bc5e292e7982f4048e951bcaf428969b8845754870fc1b"
+  }
+ ]
+}
