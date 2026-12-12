@@ -1,105 +1,105 @@
 {
  "version": 1,
  "model": "mobilenet_v3_small_224_imagenet_l2",
- "generatedAt": "2026-12-12T10:08:10Z",
+ "generatedAt": "2026-12-12T10:51:09Z",
  "files": [
   {
    "set": "30th",
    "file": "embeddings/embeddings-30th.json",
    "cards": 158,
-   "bytes": 123200,
-   "sha256": "d863cabe0f09ba7dbc6846b2ca55b634f835b9d55a7a31a9d9f9d7a8241e9690"
+   "bytes": 123598,
+   "sha256": "42d2fe3746e60c8e2a9fa49449adde9a216bc473d7e82d33984a589f9ef7927f"
   },
   {
    "set": "me01",
    "file": "embeddings/embeddings-me01.json",
    "cards": 188,
-   "bytes": 146570,
-   "sha256": "94c7a121da490f1b22e01b00801c09eab8065e9c94154de633d2f0ac20533379"
+   "bytes": 147047,
+   "sha256": "afd3764b771c4fbfa3c2eff7be5b0d7707b9ca7f93ff34b7771c51b7f8bf8f4c"
   },
   {
    "set": "me02.5",
    "file": "embeddings/embeddings-me02.5.json",
    "cards": 295,
-   "bytes": 230515,
-   "sha256": "57a193205377ce82f28321113ec3c65d3c1f930dbbe85f3507abc9873631f92b"
+   "bytes": 231266,
+   "sha256": "78e5fecad3cfbf4b14484c2404b6512b7a38e4cc761dde1f1c6bf24c27d50f0a"
   },
   {
    "set": "me02",
    "file": "embeddings/embeddings-me02.json",
    "cards": 130,
-   "bytes": 101388,
-   "sha256": "2ecdbfea0916f0c87fd75af42e23843f8ca9184c5f4095e9680ba65763c73fd7"
+   "bytes": 101734,
+   "sha256": "474eda8d820384f28d918d654e4656be75c748caf467ff66649d8d85c4ad7940"
   },
   {
    "set": "me03",
    "file": "embeddings/embeddings-me03.json",
    "cards": 124,
-   "bytes": 96714,
-   "sha256": "bb3ce3eb8879e89b8ea143dd97e49337aef73fd0ae4875235175c8aee6948d82"
+   "bytes": 97034,
+   "sha256": "86914324306bd26e423b0a15a6b02eacf3363bf48948aaaa5f12b1fc84550d57"
   },
   {
    "set": "me04",
    "file": "embeddings/embeddings-me04.json",
    "cards": 122,
-   "bytes": 95156,
-   "sha256": "ef692d30c3dca8887783a0bfdcd0d24cd3af704c8094692099fa1f9628762c9d"
+   "bytes": 95478,
+   "sha256": "2085d7e2e2e6677f29a24d5ad79626881bb23d2ef15d43aa3ee536be2eac3587"
   },
   {
    "set": "me05",
    "file": "embeddings/embeddings-me05.json",
    "cards": 120,
-   "bytes": 93598,
-   "sha256": "8481897e2899f6ddc727ad92db347ff2fd00750cf345e9745ab23f437383b382"
+   "bytes": 93918,
+   "sha256": "edc674a995da1a0b3094f478a147866b0bf1d10228a5ed589f484c1a47fb637b"
   },
   {
    "set": "me06",
    "file": "embeddings/embeddings-me06.json",
    "cards": 141,
-   "bytes": 109957,
-   "sha256": "120f31765b6448fd6db3451fd43fa55397e131b4ada93c9c2094f42238ce3f34"
+   "bytes": 110345,
+   "sha256": "fed94ef34593d6a59dca8ce2838260b161de6abe4ebea57a1b85ba91bbd2d29d"
   },
   {
    "set": "sv03.5",
    "file": "embeddings/embeddings-sv03.5.json",
    "cards": 207,
-   "bytes": 161787,
-   "sha256": "4fc59ae9182c88f99b9a7692771732fdc2dbe9559d696e5fe3bdebf35363fba0"
+   "bytes": 162287,
+   "sha256": "e0345ce1c9aeb02ad34e30fdd27d363eda72aec995c301e4eea2f5d49d4e1f4b"
   },
   {
    "set": "sv08.5",
    "file": "embeddings/embeddings-sv08.5.json",
    "cards": 180,
-   "bytes": 140700,
-   "sha256": "d42ba5dd7f251185b2c2367ad14c86c493cc4a376e36864e40cdef9b8e5548ec"
+   "bytes": 141158,
+   "sha256": "ccb4d9949591bd4447c011ede2e1f8a9205238e6e4f210f381ba1363fe800af7"
   },
   {
    "set": "sv09",
    "file": "embeddings/embeddings-sv09.json",
    "cards": 190,
-   "bytes": 148128,
-   "sha256": "78d68f3cd06848697423f35044ce7f4ea37f574cfbb7577f1b049b18eeeed9de"
+   "bytes": 148578,
+   "sha256": "278eb0bb33fb4b8447794a45abeea1d01944e823d108fa3126a3f208912bf2a0"
   },
   {
    "set": "sv10.5b",
    "file": "embeddings/embeddings-sv10.5b.json",
    "cards": 172,
-   "bytes": 134625,
-   "sha256": "d9e71125444d90262fef87b6b6d883bbf0ee3ec5397268231dbce99d3c11e728"
+   "bytes": 135097,
+   "sha256": "27903095f7d0713d159521c826899c706d013e2341cfff35c2190bd7aa894dfd"
   },
   {
    "set": "sv10.5w",
    "file": "embeddings/embeddings-sv10.5w.json",
    "cards": 173,
-   "bytes": 135407,
-   "sha256": "b8274cf078248d4f3b20d2e9eaf574f7d26f62b5a53ab5ac3d4715f0c8c01af2"
+   "bytes": 135891,
+   "sha256": "614cb135a5a2513a4cc3f9b73d183b461848d8e447dd9ac6529aefbdb2a3c92d"
   },
   {
    "set": "sv10",
    "file": "embeddings/embeddings-sv10.json",
    "cards": 244,
-   "bytes": 190194,
-   "sha256": "7c97a7dc1d4e2fbe85bc5e292e7982f4048e951bcaf428969b8845754870fc1b"
+   "bytes": 190835,
+   "sha256": "a85dfc5184a15c36b5b088fd1f434787d20cb4c4234c8c09f16c3a2cade49382"
   }
  ]
 }
