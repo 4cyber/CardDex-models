@@ -1,0 +1,117 @@
+{
+ "version": 1,
+ "model": "carddex_mnv3s_supcon_v2",
+ "generatedAt": "2026-12-16T21:09:05Z",
+ "files": [
+  {
+   "set": "30th",
+   "file": "embeddings/embeddings-30th.json",
+   "cards": 158,
+   "bytes": 56175,
+   "sha256": "0e31d51a370b0ee35639ecbfd8fbedee71f9239ca1a680c85ea854b8b8bed674"
+  },
+  {
+   "set": "me01",
+   "file": "embeddings/embeddings-me01.json",
+   "cards": 188,
+   "bytes": 66824,
+   "sha256": "0d4cd4aa6479cf90d8199e990d2b7c8be69fa4ff633f41c9651df502c6e68b85"
+  },
+  {
+   "set": "me02.5",
+   "file": "embeddings/embeddings-me02.5.json",
+   "cards": 295,
+   "bytes": 105391,
+   "sha256": "65f7cb10c6152fe3ea1dab0683a96f35779e762b10bd3f9cdb3ab688c9f01bf1"
+  },
+  {
+   "set": "me02",
+   "file": "embeddings/embeddings-me02.json",
+   "cards": 130,
+   "bytes": 46259,
+   "sha256": "b030517eb4a61a579e7faa343a308b3f2ffdb003c467e5072853baded359fa41"
+  },
+  {
+   "set": "me03",
+   "file": "embeddings/embeddings-me03.json",
+   "cards": 124,
+   "bytes": 44119,
+   "sha256": "942f7617909ec923f165d2780b68ba4858aa11b5fbe544200e8138304b52e738"
+  },
+  {
+   "set": "me04",
+   "file": "embeddings/embeddings-me04.json",
+   "cards": 122,
+   "bytes": 43415,
+   "sha256": "5a0132e96561e32a7e3dae932641a957f629b7e9eb4ea4f675715498327b2d33"
+  },
+  {
+   "set": "me05",
+   "file": "embeddings/embeddings-me05.json",
+   "cards": 120,
+   "bytes": 42707,
+   "sha256": "b8b2c4a24c11c00df8c12d217afcac63047555106dce19b045a58f7242534966"
+  },
+  {
+   "set": "me06",
+   "file": "embeddings/embeddings-me06.json",
+   "cards": 141,
+   "bytes": 50174,
+   "sha256": "3b0832b61fb62e4557dec708b7258164a627ecf98ab69bb0635a85dc45bf918a"
+  },
+  {
+   "set": "sv03.5",
+   "file": "embeddings/embeddings-sv03.5.json",
+   "cards": 207,
+   "bytes": 73956,
+   "sha256": "a6664095e22ee5c6dc3dc60b92f1a6342dc24d05456dff5fa80888a6b3b4b33c"
+  },
+  {
+   "set": "sv08.5",
+   "file": "embeddings/embeddings-sv08.5.json",
+   "cards": 180,
+   "bytes": 64347,
+   "sha256": "98ffb50dcdb2abcd75526e5dae19060b5d448daa60e1d3c7d3b71fd1387c5030"
+  },
+  {
+   "set": "sv09",
+   "file": "embeddings/embeddings-sv09.json",
+   "cards": 190,
+   "bytes": 67503,
+   "sha256": "168bf5bb6743f360cd9757b41a7f87a8e262e05320bf86560e1d672c78b57712"
+  },
+  {
+   "set": "sv10.5b",
+   "file": "embeddings/embeddings-sv10.5b.json",
+   "cards": 172,
+   "bytes": 61702,
+   "sha256": "71bf1b74449d3b95d9eed1fef3fe6b5b64840eae5b481bbbf644072d4679549c"
+  },
+  {
+   "set": "sv10.5w",
+   "file": "embeddings/embeddings-sv10.5w.json",
+   "cards": 173,
+   "bytes": 62068,
+   "sha256": "665c72ada35ab3b59590b995cabdd7e5ed0b24a089bf7b2cca86b733e1d5c5f6"
+  },
+  {
+   "set": "sv10",
+   "file": "embeddings/embeddings-sv10.json",
+   "cards": 244,
+   "bytes": 86720,
+   "sha256": "240b802597972c548e345edfc0c9fc04210b521266aba17ad36067eeb2ddcdbb"
+  }
+ ],
+ "modelFile": {
+  "file": "model.tflite",
+  "bytes": 2257332,
+  "sha256": "1c159cccb221f2fa7664b28ff578fd728ba9320518d3a23ce69eeb0cfbce34ee"
+ },
+ "gate": {
+  "sim": 0.92,
+  "margin": 0.03,
+  "floor": 0.9,
+  "ceil": 0.99
+ },
+ "contract": 1
+}
